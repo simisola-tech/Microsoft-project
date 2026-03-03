@@ -1,0 +1,44 @@
+.heroContainer {
+  width: 100%;
+  height: 80vh;
+  background-image: url("https://i.postimg.cc/y80Xc4Dz/153400-hero-background-tablet.avif");
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.microsoft {
+  width: 45%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  /* background-color: red; */
+  h1 {
+    font-size: 55px;
+  }
+}
+.imageside {
+  width: 45%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  img{
+    width: 80%;
+    height: 50%;
+    border-radius: 10px;
+  }
+}
+.Buttonholder {
+  width: 100%;
+  height: 10%;
+  display: flex;
+  gap: 10px;
+  /* background-color: azure; */
+  /* justify-content: center; */
+  align-items: center;
+}
+
+
